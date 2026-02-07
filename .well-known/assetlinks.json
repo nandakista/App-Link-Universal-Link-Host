@@ -1,0 +1,15 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jualelektronik",
+      "sha256_cert_fingerprints": [
+        "12:4D:62:04:33:4D:C2:D1:EF:B1:29:FD:01:AA:81:9E:55:71:EB:EC:FE:3F:F7:CB:2A:44:90:0C:D6:29:6C:47",
+        "EE:79:A1:18:DF:16:14:A9:D9:C0:1E:1A:CD:50:19:1F:36:5E:1D:49:4C:62:AA:31:82:7E:4A:11:43:B5:8F:4E"
+      ]
+    }
+  }
+]

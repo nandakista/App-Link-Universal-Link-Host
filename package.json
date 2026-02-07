@@ -1,0 +1,14 @@
+{
+  "name": "UniversalTest",
+  "version": "1.0.0",
+  "description": "Universal Link Test",
+  "main": "index.js",
+  "author": "Nanda Permana",
+  "license": "MIT",
+  "private": false,
+  "dependencies": {
+    "ejs": "^3.1.9",
+    "express": "^4.18.2",
+    "mobile-detect": "^1.4.5"
+  }
+}
